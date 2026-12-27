@@ -223,7 +223,7 @@ function EmptyState() {
         href="/"
         target="_blank"
         rel="noopener noreferrer"
-        className="inline-flex items-center gap-1.5 rounded-lg bg-emerald-600 px-4 py-2 text-xs font-medium text-white transition-colors hover:bg-emerald-700"
+        className="inline-flex items-center gap-1.5 rounded-lg bg-nkz-accent-base px-4 py-2 text-xs font-medium text-nkz-text-on-accent transition-colors hover:bg-nkz-accent-strong"
       >
         <ExternalLink className="h-3.5 w-3.5" />
         {t('greenhouse.open_viewer')}
